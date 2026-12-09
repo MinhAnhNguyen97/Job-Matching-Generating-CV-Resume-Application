@@ -1,0 +1,41 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<indexing>
+ <object index="9" name="TextSection" object_type="section"/>
+ <paragraph index="11" node_type="writer" parent_index="9">Firstname Lastname</paragraph>
+ <paragraph index="16" node_type="writer" parent_index="9">Home or Campus Street Address • City, State Zip • youremail@college.harvard.edu • phone number</paragraph>
+ <paragraph index="18" node_type="writer" parent_index="9">Education</paragraph>
+ <paragraph index="19" node_type="writer" parent_index="9">Harvard University                                                                            Cambridge, MA</paragraph>
+ <paragraph index="20" node_type="writer" parent_index="9">Degree, Concentration. GPA [Note: GPA is Optional]                               Graduation Date 
+Thesis [Note: Optional]</paragraph>
+ <paragraph index="21" node_type="writer" parent_index="9">Relevant Coursework: [Note: Optional. Awards and honors can also be listed here.]</paragraph>
+ <paragraph index="23" node_type="writer" parent_index="9">Study Abroad [Note: If Applicable]                                                               City, Country</paragraph>
+ <paragraph index="24" node_type="writer" parent_index="9">Study abroad coursework in                                         .              Month Year – Month Year</paragraph>
+ <paragraph index="26" node_type="writer" parent_index="9">High School Name                                                                                    City, State</paragraph>
+ <paragraph index="27" node_type="writer" parent_index="9">[Note: May include GPA, SAT/ACT scores, or academic honors an employer may want to know]	 Graduation Date</paragraph>
+ <paragraph index="29" node_type="writer" parent_index="9">Experience</paragraph>
+ <object index="31" name="Section1" object_type="section"/>
+ <object index="34" name="Section2" object_type="section"/>
+ <paragraph index="35" node_type="writer" parent_index="34"> Organization                                                                                            City, State</paragraph>
+ <paragraph index="36" node_type="writer" parent_index="34">Position Title                                                                      Month Year – Month Year</paragraph>
+ <paragraph index="37" node_type="writer" parent_index="34">Beginning with your most recent position, describe your experience, skills, and resulting outcomes in bullet form.</paragraph>
+ <paragraph index="38" node_type="writer" parent_index="34">Begin each line with an action verb and include details that will help the reader understand your accomplishments, skills, knowledge, abilities, or achievements.</paragraph>
+ <paragraph index="39" node_type="writer" parent_index="34">Quantify where possible.</paragraph>
+ <paragraph index="40" node_type="writer" parent_index="34">Do not use personal pronouns; each line should be a phrase rather than a full sentence.</paragraph>
+ <paragraph index="42" node_type="writer" parent_index="34">Organization                                                                                            City, State</paragraph>
+ <paragraph index="43" node_type="writer" parent_index="34">Position Title                                                                      Month Year – Month Year</paragraph>
+ <paragraph index="44" node_type="writer" parent_index="34">With your next-most recent position, describe your experience, skills, and resulting outcomes in bullet form.</paragraph>
+ <paragraph index="45" node_type="writer" parent_index="34">Begin each line with an action verb and include details that will help the reader understand your accomplishments, skills, knowledge, abilities, or achievements.</paragraph>
+ <paragraph index="46" node_type="writer" parent_index="34">Quantify where possible.</paragraph>
+ <paragraph index="47" node_type="writer" parent_index="34">Do not use personal pronouns; each line should be a phrase rather than a full sentence.</paragraph>
+ <paragraph index="48" node_type="writer" parent_index="34">Leadership &amp; Activities</paragraph>
+ <paragraph index="49" node_type="writer" parent_index="34">Organization                                                                                             City, State</paragraph>
+ <paragraph index="50" node_type="writer" parent_index="34"> Role                                                                                     Month Year – Month Year</paragraph>
+ <paragraph index="51" node_type="writer" parent_index="34">This section can be formatted similarly to the Experience section, or you can omit descriptions for activities.</paragraph>
+ <paragraph index="52" node_type="writer" parent_index="34">If this section is more relevant to the opportunity you are applying for, consider moving this above your Experience section.</paragraph>
+ <paragraph index="55" node_type="writer" parent_index="34">Skills &amp; Interests</paragraph>
+ <paragraph index="56" node_type="writer" parent_index="34">Technical: List computer software and programming languages and your level of fluency</paragraph>
+ <paragraph index="57" node_type="writer" parent_index="34">Language: List foreign languages and your level of fluency</paragraph>
+ <paragraph index="58" node_type="writer" parent_index="34">Laboratory: List scientific / research lab techniques or tools [If Applicable]</paragraph>
+ <paragraph index="59" node_type="writer" parent_index="34">Interests: List activities you enjoy that may spark interview conversation</paragraph>
+ <object index="61" name="Section3" object_type="section"/>
+</indexing>
